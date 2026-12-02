@@ -1,0 +1,11 @@
+dist/
+*.sqlite*
+uploads/
+.env*
+node_modules/
+.env
+.env.*
+!.env.example
+build/
+*.sqlite-journal
+.DS_Store

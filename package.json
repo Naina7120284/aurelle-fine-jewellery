@@ -1,0 +1,1 @@
+{"name":"aurelle-fine-jewellery","private":true,"type":"module","engines":{"node":">=24"},"scripts":{"dev":"node scripts/local.mjs","start":"node scripts/local.mjs","build":"node scripts/build.mjs","test":"node --test scripts/smoke.test.mjs"}}
